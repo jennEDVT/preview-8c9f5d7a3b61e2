@@ -1,0 +1,436 @@
+/* index-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.home-hero {
+  background-blend-mode: normal,normal;
+  max-height: 650px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  position: relative;
+  background: linear-gradient(135deg,var(--base-2) 0%,rgba(220,232,240,0.49) 100%),url("/preview-8c9f5d7a3b61e2/wp-content/uploads/2025/04/woman-on-leg-press-scaled.jpg") 51% 60% /cover no-repeat;
+}
+
+@media (max-width:767px) {
+  .home-hero {
+    max-height: 1000px;
+  }
+}
+
+.home-hero-inner {
+  background-blend-mode: normal,normal;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--gb-container-width);
+  position: relative;
+  z-index: 1;
+  background: none center/cover no-repeat,url("/preview-8c9f5d7a3b61e2/wp-content/plugins/generateblocks-pro/dist/assets/placeholder-lg.min.jpg") center/cover no-repeat;
+  padding: 120px 20px 420px 20px;
+}
+
+@media (max-width:767px) {
+  .home-hero-inner {
+    padding: 100px 20px 160px 20px;
+  }
+}
+
+.testimonial-narrow {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 950px;
+  padding: 40px 10px;
+}
+
+.home-introduction {
+  margin-bottom: 0px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1150px;
+  padding: 40px;
+}
+
+@media (max-width:1024px) {
+  .home-introduction {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+@media (max-width:767px) {
+  .home-introduction {
+    padding-top: 0px;
+  }
+}
+
+.home-introduction-columns {
+  display: flex;
+}
+
+@media (max-width:1024px) {
+  .home-introduction-columns {
+    flex-wrap: wrap;
+  }
+}
+
+.home-introduction-copy {
+  width: 50%;
+  padding: 40px 80px 80px 80px;
+}
+
+@media (max-width:1024px) {
+  .home-introduction-copy {
+    order: 2;
+    width: 100%;
+    padding: 80px 0px;
+  }
+}
+
+@media (max-width:767px) {
+  .home-introduction-copy {
+    padding-bottom: 0px;
+    padding-top: 0px;
+    width: 100%;
+  }
+}
+
+.home-introduction-photo {
+  background-blend-mode: normal,normal;
+  background-color: var(--accent);
+  overflow-x: hidden;
+  overflow-y: hidden;
+  position: relative;
+  width: 50%;
+  background: url("/preview-8c9f5d7a3b61e2/wp-content/uploads/2025/04/woman-on-chest-press-machine-scaled.jpg") 48% 17%/cover no-repeat,linear-gradient(to right,#e5e7e7 0%,rgba(220,232,240,0.49) 100%);
+  border-radius: 10px 100px;
+  padding: 40px;
+}
+
+@media (max-width:1024px) {
+  .home-introduction-photo {
+    min-height: 500px;
+    order: 1;
+    width: 100%;
+  }
+}
+
+@media (max-width:767px) {
+  .home-introduction-photo {
+    min-height: 400px;
+    width: 100%;
+  }
+}
+
+.testimonial-narrow-alt {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 950px;
+  padding: 40px 10px;
+}
+
+.home-about-columns {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1150px;
+  padding: 40px;
+}
+
+@media (max-width:1024px) {
+  .home-about-columns {
+    flex-wrap: wrap;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+@media (max-width:767px) {
+  .home-about-columns {
+    padding-top: 0px;
+  }
+}
+
+.home-about-photo {
+  background-blend-mode: normal;
+  background-image: url("/preview-8c9f5d7a3b61e2/wp-content/uploads/2025/04/profile-pic.png");
+  background-position: 51% 31%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  position: relative;
+  width: 50%;
+  border-radius: 10px 100px;
+  padding: 40px;
+}
+
+@media (max-width:1024px) {
+  .home-about-photo {
+    min-height: 500px;
+    order: 1;
+    width: 100%;
+  }
+}
+
+@media (max-width:767px) {
+  .home-about-photo {
+    min-height: 400px;
+    width: 100%;
+  }
+}
+
+.home-about-copy {
+  width: 50%;
+  padding: 80px 80px 40px 80px;
+}
+
+@media (max-width:1024px) {
+  .home-about-copy {
+    order: 2;
+    width: 100%;
+    padding: 80px 0px;
+  }
+}
+
+@media (max-width:767px) {
+  .home-about-copy {
+    padding-bottom: 0px;
+    padding-top: 0px;
+    width: 100%;
+  }
+}
+
+.testimonial-wide {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 950px;
+  padding: 40px;
+}
+
+.home-services {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1150px;
+  padding: 40px;
+}
+
+.index-image-column {
+  border-radius: 30px;
+}
+
+.home-hero-wave {
+  bottom: -1px;
+  color: #000000;
+  left: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+}
+
+.home-hero-wave svg {
+  fill: currentColor;
+  width: 100%;
+  color: var(--base-3);
+  height: 150px;
+}
+
+.home-hero-title {
+  color: var(--primary-blue);
+  font-size: 65px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.1em;
+  max-width: 800px;
+  text-align: center;
+  text-transform: capitalize;
+  margin: 0px auto;
+}
+
+@media (max-width:767px) {
+  .home-hero-title {
+    font-size: 45px;
+    letter-spacing: 0.05em;
+    line-height: 1.1em;
+  }
+}
+
+.home-hero-subtitle {
+  color: var(--primary-blue);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  line-height: 1.4em;
+  max-width: 800px;
+  text-align: center;
+  text-transform: none;
+  margin: 30px auto;
+}
+
+@media (max-width:767px) {
+  .home-hero-subtitle {
+    color: var(--primary-blue);
+    font-size: 21px;
+    line-height: 1.3em;
+  }
+}
+
+.index-we-are-stronger-than-we-realize-heading {
+  color: var(--primary-blue);
+}
+
+@media (max-width:767px) {
+  .index-we-are-stronger-than-we-realize-heading {
+    font-size: 36px;
+  }
+}
+
+.index-explore-services-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-explore-services-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-hi-i-m-jenn-and-the-first-thing-heading {
+  color: var(--primary-blue);
+}
+
+@media (max-width:767px) {
+  .index-hi-i-m-jenn-and-the-first-thing-heading {
+    margin-top: 0px;
+    padding-top: 0px;
+  }
+}
+
+.index-my-story-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-my-story-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-ways-to-work-together-heading {
+  color: var(--primary-blue);
+  font-size: 40px;
+}
+
+@media (max-width:767px) {
+  .index-ways-to-work-together-heading {
+    color: var(--primary-blue);
+    font-size: 40px;
+    text-align: center;
+  }
+}
+
+.index-learn-more-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  margin-right: auto;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-learn-more-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-explore-hybrid-programs-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-explore-hybrid-programs-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-learn-more-link-2 {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-learn-more-link-2:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-schedule-a-free-consultation-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.index-schedule-a-free-consultation-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+}
+
+.index-woman-on-chest-press-machine-image {
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+  padding-bottom: 20px;
+  width: auto;
+}
+
+.index-jenn-baudreau-image {
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+  padding-bottom: 20px;
+  width: auto;
+}

@@ -1,0 +1,77 @@
+/* what-kind-of-exercise-is-best-for-women-in-midlife-components */
+:root {
+  --gb-container-width: var(--content-width);
+}
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+.gb-highlight {
+  background: none;
+}
+.gb-shape {
+  line-height: 0;
+}
+.what-kind-of-exercise-is-what-kind-of-exercise-is-best-fo-section {
+  padding: 20px;
+}
+.gb-element-cf8afd29 {
+  background-blend-mode: normal,;
+  background-color: #848cb7;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  position: relative;
+  background: linear-gradient(to left,rgba(132,140,184,0.63) 0%,rgba(132,140,184,0.63) 100%),var(--inline-bg-image) 51% 49%;
+}
+.gb-element-b1a3b380 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--gb-container-width);
+  position: relative;
+  z-index: 1;
+  padding: 180px 20px;
+}
+.gb-element-eb2b855c {
+  column-gap: 10px;
+  display: flex;
+  justify-content: center;
+  padding: 0px;
+}
+@media (max-width:767px) {
+  .gb-element-eb2b855c {
+    align-items: center;
+    flex-direction: column;
+  }
+}
+.gb-text-5b5b9564 {
+  color: var(--color-white);
+  letter-spacing: 0.05em;
+  text-align: center;
+}
+.gb-text-418524ef {
+  color: var(--color-white);
+  display: inline-flex;
+  font-size: 14px;
+  margin-bottom: 0px;
+  padding-right: 5px;
+}
+.gb-text-418524ef a {
+  color: var(--color-white);
+}
+.gb-text-418524ef a:hover {
+  color: #f7f9ff;
+}
+.gb-text-b040ec52 {
+  color: var(--color-white);
+  display: inline-flex;
+  font-size: 14px;
+  margin-bottom: 0px;
+}
+.gb-text-b040ec52 a {
+  color: var(--color-white);
+}
+.gb-text-b040ec52 a:hover {
+  color: #f7f9ff;
+}

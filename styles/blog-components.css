@@ -1,0 +1,25 @@
+/* author__perennialpowerllc_dut6qb-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.why-exercise-feels-hard-a-why-starting-exercise-in-midlife-section {
+  padding: 20px;
+}

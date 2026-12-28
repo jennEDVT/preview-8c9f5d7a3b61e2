@@ -1,0 +1,33 @@
+/* schedule-a-free-movement-assessment-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.schedule-a-free-movement-training-that-meets-you-where-yo-section {
+  margin: 20px 40px;
+  padding: 20px 40px;
+}
+
+@media (max-width:767px) {
+  .schedule-a-free-movement-training-that-meets-you-where-yo-section {
+    margin: 20px;
+    padding: 20px;
+  }
+}

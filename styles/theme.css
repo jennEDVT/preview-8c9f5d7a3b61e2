@@ -1,0 +1,21 @@
+/* Perennial Power design tokens. Edit these values for site-wide changes. */
+:root {
+  --color-brand-blue: #21759B;
+  --color-brand-orange: #E45A00;
+  --color-text: #444444;
+  --color-muted: #666666;
+  --color-subtle: #888888;
+  --color-surface: #f8fbff;
+  --color-white: #ffffff;
+
+  --font-body: Poppins, sans-serif;
+  --font-heading: Domine, serif;
+  --content-width: 1200px;
+  --article-width: 800px;
+  --body-size: 16px;
+  --body-line-height: 1.8;
+  --h1-size: 34px;
+  --h2-size: 30px;
+  --h3-size: 26px;
+  --h4-size: 22px;
+}

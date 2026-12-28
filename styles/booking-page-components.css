@@ -1,0 +1,29 @@
+/* booking-page-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.booking-page-schedule-a-free-consultation-section {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1000px;
+  padding-left: 20px;
+  padding-right: 20px;
+}

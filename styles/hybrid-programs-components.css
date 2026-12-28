@@ -1,0 +1,76 @@
+/* hybrid-programs-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.hybrid-programs-hybrid-programs-personal-trainin-section {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 900px;
+  padding: 20px 40px;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+  border-radius: 50px;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link-2 {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link-2:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+  border-radius: 50px;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link-3 {
+  align-items: center;
+  background-color: var(--primary-blue);
+  color: var(--color-white);
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+}
+
+.hybrid-programs-schedule-a-free-consultation-link-3:is(:hover,:focus) {
+  background-color: var(--contrast);
+  color: var(--color-white);
+  border-radius: 50px;
+}

@@ -1,0 +1,22 @@
+/* wp-custom-css */
+a.gb-button {
+  transition: all 0.5s ease 0s;
+}
+.post-image img {
+  border-radius: 20px;
+}
+@media (max-width:768px) {
+  .inside-footer-widgets {
+    text-align: center;
+  }
+}
+.top-bar {
+  background-color: var(--primary-blue);
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  padding: 0 20px;
+}
+.top-bar a {
+  color: white;
+}

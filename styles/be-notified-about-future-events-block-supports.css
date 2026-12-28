@@ -1,0 +1,7 @@
+/* be-notified-about-future-events-block-supports */
+.wp-elements-1 a:where(:not(.wp-element-button)) {
+  color: var(--wp--preset--color--base-3);
+}
+.wp-elements-2 a:where(:not(.wp-element-button)) {
+  color: var(--wp--preset--color--base-3);
+}

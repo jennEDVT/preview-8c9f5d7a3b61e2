@@ -1,0 +1,28 @@
+/* be-notified-about-future-events-components */
+
+:root {
+  --gb-container-width: var(--content-width);
+}
+
+.gb-container .wp-block-image img {
+  vertical-align: middle;
+}
+
+.gb-grid-wrapper .wp-block-image {
+  margin-bottom: 0;
+}
+
+.gb-highlight {
+  background: none;
+}
+
+.gb-shape {
+  line-height: 0;
+}
+
+.be-notified-about-future-thank-you-for-your-interest-in-t-section {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 900px;
+  padding: 20px;
+}
