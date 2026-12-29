@@ -26,7 +26,7 @@
   overflow-x: hidden;
   overflow-y: hidden;
   position: relative;
-  background: linear-gradient(135deg,var(--base-2) 0%,rgba(220,232,240,0.49) 100%),url("/preview-8c9f5d7a3b61e2/wp-content/uploads/2025/04/woman-on-leg-press-scaled.jpg") 51% 60% /cover no-repeat;
+  background: linear-gradient(135deg,var(--base-2) 0%,rgba(220,232,240,0.49) 100%),url("/preview-8c9f5d7a3b61e2/images/hero-1600.webp") 51% 60% /cover no-repeat;
 }
 
 @media (max-width:767px) {
@@ -42,7 +42,7 @@
   max-width: var(--gb-container-width);
   position: relative;
   z-index: 1;
-  background: none center/cover no-repeat,url("/preview-8c9f5d7a3b61e2/wp-content/plugins/generateblocks-pro/dist/assets/placeholder-lg.min.jpg") center/cover no-repeat;
+  background: none;
   padding: 120px 20px 420px 20px;
 }
 
@@ -169,7 +169,7 @@
 
 .home-about-photo {
   background-blend-mode: normal;
-  background-image: url("/preview-8c9f5d7a3b61e2/wp-content/uploads/2025/04/profile-pic.png");
+  background-image: url("/preview-8c9f5d7a3b61e2/images/jenn-profile.webp");
   background-position: 51% 31%;
   background-repeat: no-repeat;
   background-size: cover;

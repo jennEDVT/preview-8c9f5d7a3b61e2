@@ -40,3 +40,96 @@ a.has-primary-blue-background-color:hover {
     padding: 20px;
   }
 }
+
+/* Mobile header: use the same horizontal wordmark as desktop, with a real tap target. */
+@media (max-width: 1024px) {
+  #mobile-header .inside-navigation.grid-container {
+    min-height: 72px;
+    padding-inline: 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #mobile-header .site-logo.mobile-header-logo {
+    height: auto;
+    margin: 0;
+    flex: 0 1 auto;
+  }
+  #mobile-header .site-logo.mobile-header-logo img {
+    width: clamp(132px, 40vw, 168px);
+    height: auto;
+    display: block;
+  }
+  #mobile-header .menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    line-height: 1;
+    margin-left: auto;
+    flex: 0 0 48px;
+    color: var(--color-text);
+  }
+  #mobile-header .menu-toggle .gp-icon {
+    font-size: 24px;
+    line-height: 1;
+  }
+  #generate-slideout-menu .main-nav ul li a {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --h1-size: clamp(27px, 7vw, 34px);
+    --h2-size: clamp(23px, 6vw, 30px);
+    --h3-size: clamp(21px, 5.5vw, 26px);
+  }
+  .home-hero {
+    max-height: none;
+    background-image: linear-gradient(135deg,var(--base-2) 0%,rgba(220,232,240,0.49) 100%), url("/preview-8c9f5d7a3b61e2/images/hero-768.webp");
+  }
+  .home-hero-inner {
+    padding: 52px 20px 115px;
+  }
+  .home-hero-title {
+    font-size: clamp(31px, 8.5vw, 45px);
+    line-height: 1.17;
+    letter-spacing: .025em;
+    text-wrap: balance;
+  }
+  .home-hero-subtitle {
+    font-size: clamp(16px, 4.5vw, 20px);
+    letter-spacing: .08em;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+  .home-hero .wp-block-button__link {
+    font-size: clamp(15px, 4vw, 18px);
+    padding: 14px 22px;
+  }
+  .blog-banner-inner { padding: 44px 20px; }
+  .blog-banner-title {
+    font-size: clamp(24px, 6vw, 34px);
+    overflow-wrap: anywhere;
+    letter-spacing: .025em;
+  }
+  .about-intro .wp-block-media-text__content { padding-inline: 0; }
+  .about-intro .wp-block-media-text__media { margin-bottom: 18px; }
+  .about-jenn-about-jenn-section,
+  .home-introduction,
+  .home-about-columns,
+  .home-services {
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+  .public-scheduling-calenda-embed {
+    margin: 20px 0;
+    padding-inline: 12px;
+  }
+  .entry-content iframe { max-width: 100%; }
+  .entry-content, .entry-summary { overflow-wrap: break-word; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}
